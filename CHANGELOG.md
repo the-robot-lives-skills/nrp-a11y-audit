@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026-12-01
+
+- epic(promo-infrastructure): promote 15 infrastructure skills to standalone the-robot-lives-skills repos as private subtrees (README prep, subtree split+graft, subtrees.tsv registration) — merged via epic PR
 - chore(promo): promote design-frontend group to the-robot-lives-skills — lit-dev, web-accessibility, web-perf, zellij-engineer (private subtree repos); epic/promo-design-frontend; 8 deferred (cross-ref vendoring prep owed: mockup-direction-workflow/asset-prompt-payload-schema/marketing-overview-schema shared refs)
 - chore(promo): promote mobile-desktop fixups to the-robot-lives-skills — electron-app-engineer, metal-graphics-dev (private subtree repos); epic/promo-mobile-desktop-fixups; unblocked by gate tighten #69
 - fix(promote): promote-skill.sh cross-ref gate tightened to require the real vendoring form ((../)+shared/) — prose ("shared/managed buffer") and code-path ("src/shared/ipc.ts") matches no longer trip the none-parsed GATE-FAIL; real ../../shared/ refs still vendor-gated (#69)
