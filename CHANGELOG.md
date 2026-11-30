@@ -1,6 +1,14 @@
 # Changelog
 
 ## 2026-12-01
+- chore(promo): promote design-frontend group to the-robot-lives-skills — lit-dev, web-accessibility, web-perf, zellij-engineer (private subtree repos); epic/promo-design-frontend; 8 deferred (cross-ref vendoring prep owed: mockup-direction-workflow/asset-prompt-payload-schema/marketing-overview-schema shared refs)
+- chore(promo): promote mobile-desktop fixups to the-robot-lives-skills — electron-app-engineer, metal-graphics-dev (private subtree repos); epic/promo-mobile-desktop-fixups; unblocked by gate tighten #69
+- fix(promote): promote-skill.sh cross-ref gate tightened to require the real vendoring form ((../)+shared/) — prose ("shared/managed buffer") and code-path ("src/shared/ipc.ts") matches no longer trip the none-parsed GATE-FAIL; real ../../shared/ refs still vendor-gated (#69)
+- chore(promo): promote mobile-desktop group to the-robot-lives-skills — android-mobile, ios-mobile-engineer, osx-design-and-develop, unity-developer (private subtree repos); epic/promo-mobile-desktop; electron-app-engineer + metal-graphics-dev deferred (cross-ref gate false positives: src/shared/ipc.ts code path, shared/managed buffer prose)
+- chore(promo): promote cloudflare group to the-robot-lives-skills — agents-sdk, cloudflare, turnstile-spin, wrangler (private subtree repos); epic/promo-cloudflare
+- chore(promo): promote mcp group to the-robot-lives-skills — mcp-engineer (private subtree repo); epic/promo-mcp
+- chore(promo): promote elixir group to the-robot-lives-skills — elixir-engineer, noizu-frameworks (private subtree repos); epic/promo-elixir
+- epic/promo-docs-meta: promoted 9 docs-meta skills (audio-engineer, claude-plugin-engineer, content-generator, game-design, proposal-writer, site-walkthrough, skill-engineer, skill-evaluator, technical-writer) to private the-robot-lives-skills repos and re-grafted as subtrees.
 
 - fix(skills): promote-skill.sh targets plural org the-robot-lives-skills (singular org does not exist on GitHub) + real-mode preflight `gh api orgs/$ORG` existence check (#61)
 
@@ -57,3 +65,5 @@
 - docs(hologram-engineer): deployment reference gains the scaffold secret/salt + source-map hygiene guardrail (#35), matching the hologram-start-app scaffold hardening.
 - docs(hologram-engineer): two CI traps that make a Hologram probe smoke fail (#34).
 - docs(hologram-engineer): settled the k8s probe pattern — readiness httpGet, liveness tcpSocket (#33).
+## 2026-12-01
+- epic/promo-passive-income: promoted 7 business-growth skills (ai-templates, content-publishing, conversion-engineer, market-intelligence, marketing, monetization-strategy, print-on-demand) to private the-robot-lives-skills repos and re-grafted as subtrees.
