@@ -80,12 +80,18 @@ while [[ $# -gt 0 ]]; do
 done
 
 [[ -n "$SKILL_ARG" ]] || { usage >&2; exit 1; }
-if [[ "$SKILL_ARG" != */* || "$SKILL_ARG" == */*/* || "$SKILL_ARG" == */ || "$SKILL_ARG" == /* ]]; then
-  die "expected <category>/<skill>, got: $SKILL_ARG"
+if [[ "$SKILL_ARG" == */*/* ]]; then
+  # Nested run-plan children only: <category>/run-plans/<skill> (container never promoted).
+  NESTED_MID="$(printf '%s' "$SKILL_ARG" | cut -d/ -f2)"
+  [[ "$NESTED_MID" == "run-plans" ]] || die "nested arg only supported as <category>/run-plans/<skill>, got: $SKILL_ARG"
+  SKILL="${SKILL_ARG##*/}"
+  PREFIX="skills/${SKILL_ARG}"
+else
+  [[ "$SKILL_ARG" != */* || "$SKILL_ARG" == */ || "$SKILL_ARG" == /* ]] && die "expected <category>/<skill>, got: $SKILL_ARG"
+  CATEGORY="${SKILL_ARG%%/*}"
+  SKILL="${SKILL_ARG##*/}"
+  PREFIX="skills/${CATEGORY}/${SKILL}"
 fi
-CATEGORY="${SKILL_ARG%%/*}"
-SKILL="${SKILL_ARG##*/}"
-PREFIX="skills/${CATEGORY}/${SKILL}"
 
 # ---------- root resolution ----------
 if [[ -n "$OVERRIDE_ROOT" ]]; then
