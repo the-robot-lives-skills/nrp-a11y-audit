@@ -276,7 +276,7 @@ All interpolated expressions are **auto HTML-escaped** (XSS-safe). State/props a
 Advisory tier — run this when the user asks for visual direction or when
 starting a new public-facing surface; never block core Hologram work on it.
 Before committing to a visual style for the surface, run the shared
-mockup-direction workflow (`../../../shared/mockup-direction-workflow.md`):
+mockup-direction workflow (`references/shared/mockup-direction-workflow.md`):
 plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan +
 prompts** → generate → agent critique + user feedback loop → proceed only
@@ -328,7 +328,7 @@ Bypass: only on explicit "skip mockups" — note it in the project tracker.
 | **UX interaction patterns** | `references/patterns/ux-interaction-patterns.md` |
 | **Accessibility** | `references/patterns/accessibility-patterns.md` |
 | **End-to-end build** | `references/worked-example-interactive-dashboard.md` |
-| **Visual direction mockups** | `../../../shared/mockup-direction-workflow.md` |
+| **Visual direction mockups** | `references/shared/mockup-direction-workflow.md` |
 
 All reference paths are relative to `references/`.
 

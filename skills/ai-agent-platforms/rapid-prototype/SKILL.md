@@ -192,7 +192,7 @@ Produce the decision document. Three possible outcomes:
 
 ## Visual Direction Mockups
 
-Before committing to a visual style for a spike's user-visible surface, use the shared mockup-direction workflow (`../shared/mockup-direction-workflow.md`) for tool detection and provider selection; the default fallback is inline SVG. The workflow: plan 3–5 style directions → prepare `.media.prompt` prompts → **hard gate: user approves plan + prompts** → generate → agent critique + user feedback loop → proceed only with the user-selected direction.
+Before committing to a visual style for a spike's user-visible surface, use the shared mockup-direction workflow (`references/shared/mockup-direction-workflow.md`) for tool detection and provider selection; the default fallback is inline SVG. The workflow: plan 3–5 style directions → prepare `.media.prompt` prompts → **hard gate: user approves plan + prompts** → generate → agent critique + user feedback loop → proceed only with the user-selected direction.
 
 - **Mockup artifacts:** UI direction boards for the demo
 - **Gate trigger:** spike has a user-visible surface
@@ -236,7 +236,7 @@ Before committing to a visual style for a spike's user-visible surface, use the 
 | **Understanding evaluation criteria** | `feasibility-framework.md` |
 | **Seeing a full walkthrough** | `worked-example-api-integration.md` |
 | **Adapting for non-code prototypes** | `prototype-variants.md` |
-| **Planning visual style directions** | `../shared/mockup-direction-workflow.md` |
+| **Planning visual style directions** | `references/shared/mockup-direction-workflow.md` |
 
 All reference paths are relative to `references/`.
 
@@ -263,7 +263,7 @@ All reference paths are relative to `references/`.
 - [worked-example-api-integration.md](references/worked-example-api-integration.md) — Full walkthrough: evaluating whether a third-party API meets latency and reliability requirements
 
 ### Shared
-- [mockup-direction-workflow.md](../../../shared/mockup-direction-workflow.md) — Cross-skill visual direction mockup loop (plan → gate → generate → lock-in)
+- [mockup-direction-workflow.md](references/shared/mockup-direction-workflow.md) — Cross-skill visual direction mockup loop (plan → gate → generate → lock-in)
 
 ### Assets
 - [prototype-brief.md](assets/prototype-brief.md) — Fillable intake form for hypothesis, success criteria, timebox, and anti-scope

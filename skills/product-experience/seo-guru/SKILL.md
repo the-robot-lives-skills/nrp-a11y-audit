@@ -13,7 +13,7 @@ allowed-tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 
 Audit, optimize, and generate SEO/GEO/AEO content for the GreatNonprofits platform. Operates in four modes across three pillars: crawlability, structure, authority.
 
-> **Inputs:** read `marketing-overview.yaml` at the product repo root if present (schema: [../../business-growth/marketing/references/marketing-overview-schema.md](../../business-growth/marketing/references/marketing-overview-schema.md)) — product identity, positioning, and audiences inform keyword intent and generated copy; don't overwrite marketing-owned fields — propose changes.
+> **Inputs:** read `marketing-overview.yaml` at the product repo root if present (schema: [references/shared/marketing-overview-schema.md](references/shared/marketing-overview-schema.md)) — product identity, positioning, and audiences inform keyword intent and generated copy; don't overwrite marketing-owned fields — propose changes.
 
 ## Project Context
 

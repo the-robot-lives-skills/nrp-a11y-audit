@@ -33,7 +33,7 @@ ch-description: >-
 
 Comprehensive design methodology for building conversion-focused, accessible, and beautiful interfaces. LLM-native and optimized for AI-assisted design at every stage.
 
-> **Inputs:** read `marketing-overview.yaml` at the product repo root if present (schema: [../../business-growth/marketing/references/marketing-overview-schema.md](../../business-growth/marketing/references/marketing-overview-schema.md)) — take audiences, voice, demo, and positioning from it for briefs and copy you implement; don't overwrite marketing-owned fields — propose changes.
+> **Inputs:** read `marketing-overview.yaml` at the product repo root if present (schema: [references/shared/marketing-overview-schema.md](references/shared/marketing-overview-schema.md)) — take audiences, voice, demo, and positioning from it for briefs and copy you implement; don't overwrite marketing-owned fields — propose changes.
 
 ## Overview
 
@@ -414,7 +414,7 @@ Quick preview: `npx @noizu/styleguide serve ./design/theme/`
 
 ## Visual Direction Mockups
 
-Before committing to a visual style for a new page, site, or brand surface, run the shared mockup-direction workflow (`../../../shared/mockup-direction-workflow.md`): plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana / `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** → generate → agent critique + user feedback loop → proceed only with the user-selected direction. Tool detection: `generate-media-prompt` CLI first, npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
+Before committing to a visual style for a new page, site, or brand surface, run the shared mockup-direction workflow (`references/shared/mockup-direction-workflow.md`): plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana / `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan + prompts** → generate → agent critique + user feedback loop → proceed only with the user-selected direction. Tool detection: `generate-media-prompt` CLI first, npl-mcp media tool when live, inline SVG/HTML fallback with disclosed downgrade.
 
 - **Mockup artifacts:** landing/product-page style boards, hero concepts
 - **Gate trigger:** new page/site/brand surface
@@ -549,7 +549,7 @@ Before committing to a visual style for a new page, site, or brand surface, run 
 | **Package imports & component API** | `references/outputs/engine-styleguide.md` §10 |
 | **Feedback iteration** | `references/process/iteration.md` |
 | **Generating brand/OG/hero/screen art** | `references/outputs/media-prompts.md` |
-| **Planning visual style directions** | `../../../shared/mockup-direction-workflow.md` |
+| **Planning visual style directions** | `references/shared/mockup-direction-workflow.md` |
 
 All reference paths are relative to `references/`.
 
@@ -654,7 +654,7 @@ All reference paths are relative to `references/`.
 - [media-prompts.md](references/outputs/media-prompts.md) — .media.prompt file convention for brand/OG/hero/screen asset generation
 
 **Shared:**
-- [mockup-direction-workflow.md](../../../shared/mockup-direction-workflow.md) — Cross-skill visual direction mockup loop (plan → gate → generate → lock-in)
+- [mockup-direction-workflow.md](references/shared/mockup-direction-workflow.md) — Cross-skill visual direction mockup loop (plan → gate → generate → lock-in)
 
 ### Assets
 - [design-brief-worksheet.md](assets/design-brief-worksheet.md) — Fillable worksheet for capturing design requirements, constraints, and success criteria
