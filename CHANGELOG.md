@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+- epic(promo-deferred-vendoring): vendored shared refs into references/shared/ and promoted the last 9 deferred skills to private the-robot-lives-skills repos (hologram-engineer, react-engineer, theme-designer, tui-engineer, user-experience-engineer, media-generator, graphic-designer, seo-guru, rapid-prototype); mockup-direction-workflow / asset-prompt-payload-schema / marketing-overview-schema vendored verbatim, SKILL.md links repointed mechanically (references/shared/<file> per the #69 gate); run-planner still deferred (un-parseable run-plans prose ref in SKILL.md, GATE-FAIL: none could be parsed for vendoring — vendoring prep landed inert); tsv 47→56 rows; PR #74
+
 - epic(promo-infrastructure): promote 15 infrastructure skills to standalone the-robot-lives-skills repos as private subtrees (agent-optimize, api-designer, app-hydrator, dba-db-designer-and-tuning, devops-engineer, kubernetes-engineer, media-solution-architect, plugin-architect, principal-engineer, refactoring-engineer, sdlc-engineer, signoz-terraform-provider, story-to-release, terraform-engineer, threat-modeler); app-hydrator vendored shared/mockup-direction-workflow.md; PR #72
 
 - chore(promo): promote agents group to the-robot-lives-skills — agent-architect, agentic-harness-engineer, agentic-project-manager, code-auditor, context-distill, foreman, npl-author, persona-session, prompt-engineer, pubsub-monitor, research-and-development, sdet-engineer, team-member (private subtree repos); epic/promo-agents; rapid-prototype + run-planner deferred (cross-ref vendoring prep owed: shared mockup-direction-workflow + run-plans _shared refs)
