@@ -9,7 +9,7 @@ An executable run plan that turns the **web-accessibility** skill's 5-step audit
 into a gated audit run: scope frozen up front, an automated axe scan, a keyboard pass, a
 screen-reader spot-check, a manual WCAG 2.2 sweep with tool-computed contrast ratios, and
 a prioritized fix list as the terminal artifact. The manifest (`plan.yaml`,
-`noizu.run-plan/v1`) is normative — this file orients; the runner executes from the
+`nrp.run-plan/v1`) is normative — this file orients; the runner executes from the
 manifest.
 
 ## The audit arc (30 seconds)

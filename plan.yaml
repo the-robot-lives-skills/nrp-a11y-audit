@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-a11y-audit
 title: Web Accessibility Audit (WCAG 2.2, evidence-gated)
 description: >-
